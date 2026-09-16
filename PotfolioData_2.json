@@ -9,7 +9,7 @@
         "participants": "2명",
         "responsibilities": "개발, 디자인, 유지보수",
         "MainImages": "https://raw.githubusercontent.com/jjh1129jh/PotfolioJSON/refs/heads/main/img/balanceinvest.png",
-        "weblink": ["https://www.kpsm-edu.co.kr/"],
+        "weblink": ["https://www.balanceinvest.co.kr/"],
         "bgcolor": "#353535",
         "image" : [],
         "imageS" : [
@@ -30,7 +30,7 @@
         "participants": "2명",
         "responsibilities": "개발, 디자인, 유지보수",
         "MainImages": "https://raw.githubusercontent.com/jjh1129jh/PotfolioJSON/refs/heads/main/img/kpsm.png",
-        "weblink": ["http://balanceinvest.co.kr/"],
+        "weblink": ["https://www.kpsm-edu.co.kr/"],
         "bgcolor": "#353535",
         "image" : [],
         "imageS" : [
