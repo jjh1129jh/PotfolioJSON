@@ -1,6 +1,65 @@
 [
     {
         "id": 99,
+        "name": "밸런스투자아카데미",
+        "Language": ["css", "jquery","php"],
+        "contentS": "주식투자 교육기관입니다.",
+        "contentL": "주식투자 교육기관입니다. 10년 이상된 올드한 디자인의 페이지를 새롭게 리뉴얼 해보았습니다.",
+        "contribution": "★★★★★",
+        "participants": "2명",
+        "responsibilities": "개발, 디자인, 유지보수",
+        "MainImages": "https://raw.githubusercontent.com/jjh1129jh/PotfolioJSON/refs/heads/main/img/balanceinvest.png",
+        "weblink": ["https://www.kpsm-edu.co.kr/"],
+        "bgcolor": "#353535",
+        "image" : [],
+        "imageS" : [
+            {
+                "img" : "https://raw.githubusercontent.com/jjh1129jh/PotfolioJSON/refs/heads/main/img/balanceinvest_1.png",
+                "text" : "관리자화면입니다. 민감한 내용은 블러처리 하였습니다."
+            }
+        ],
+        "objcolor": "#e3ba4e"
+    },
+    {
+        "id": 98,
+        "name": "K-PSM 교육센터",
+        "Language": ["css", "jquery","php"],
+        "contentS": "한국공정안전환경센터 관련 기관의 교육을 위한 홈페이지입니다.",
+        "contentL": "한국공정안전환경센터 관련 기관의 교육을 위한 홈페이지입니다. 사이트를 이관하면서 기존 업체와의 차별점을 두기위해 디자인을 업그레이드 리뉴얼 하였고 기존에 없던 반응형을 추가하였으며, 심심해보이지 않도록 인터렉티브요소로 꾸며봤습니다. (현재 미운영중이므로 관리자페이지가 닫혀있습니다.)",
+        "contribution": "★★★★★",
+        "participants": "2명",
+        "responsibilities": "개발, 디자인, 유지보수",
+        "MainImages": "https://raw.githubusercontent.com/jjh1129jh/PotfolioJSON/refs/heads/main/img/kpsm.png",
+        "weblink": ["http://balanceinvest.co.kr/"],
+        "bgcolor": "#353535",
+        "image" : [],
+        "imageS" : [
+        ],
+        "objcolor": "#e3ba4e"
+    },
+    {
+        "id": 97,
+        "name": "라미에르 붙임머리",
+        "Language": ["css", "jquery","php"],
+        "contentS": "붙임머리 가게를 창업을 계획중이시거나 업장을 운영중인 분들을 위한 붙임머리 강의 페이지입니다.",
+        "contentL": "붙임머리 가게를 창업을 계획중이시거나 업장을 운영중인 분들을 위한 붙임머리 강의 페이지입니다.",
+        "contribution": "★★★★★",
+        "participants": "2명",
+        "responsibilities": "개발, 디자인, 유지보수",
+        "MainImages": "https://raw.githubusercontent.com/jjh1129jh/PotfolioJSON/refs/heads/main/img/lamiere.png",
+        "weblink": ["https://lamiere.kr/"],
+        "bgcolor": "#353535",
+        "image" : [],
+        "imageS" : [
+            {
+                "img" : "https://raw.githubusercontent.com/jjh1129jh/PotfolioJSON/refs/heads/main/img/lamiere_1.png",
+                "text" : "관리자화면입니다. 민감한 내용은 블러처리 하였습니다."
+            }
+        ],
+        "objcolor": "#e3ba4e"
+    },
+    {
+        "id": 96,
         "name": "세븐브릭스 학습 페이지",
         "Language": ["css", "jquery"],
         "contentS": "학습활동을 하면서 자신만의 비버를 꾸밀수있는 교육콘텐츠입니다.",
@@ -69,7 +128,7 @@
         "objcolor": "#e3ba4e"
     },
     {
-        "id": 98,
+        "id": 95,
         "name": "쌤하고 홍보 페이지",
         "Language": ["css", "jquery"],
         "contentS": "새롭게 론칭한 쌤하고 학습도우미 서비스를 홍보하기위해 제작한 페이지입니다.",
@@ -98,7 +157,7 @@
         "objcolor": "#e3ba4e"
     },
     {
-        "id": 97,
+        "id": 94,
         "name": "쌤하고 학부모 페이지",
         "Language": ["css", "jquery"],
         "contentS": "자녀의 쌤하고 학습을 관리하기위한 학부모 모바일 페이지입니다.",
@@ -135,7 +194,7 @@
         "objcolor": "#e3ba4e"
     },
     {
-        "id": 96,
+        "id": 93,
         "name": "쌤하고 학습자 학습관리 페이지",
         "Language": ["css", "jquery"],
         "contentS": "선생님과 화상통화하면서 쌤하고 교육일정의 관리 및 소통을 진행합니다.",
@@ -168,7 +227,7 @@
         "objcolor": "#e3ba4e"
     },
     {
-        "id": 95,
+        "id": 92,
         "name": "쉐보레 콜로라도",
         "Language": ["css", "jquery"],
         "contentS": "쉐보레의 콜로라도가 25년 새로운 모델로 출시되면서 그에 맞춰 진행된 프로젝트입니다.",
@@ -217,7 +276,7 @@
         "objcolor": "#e3ba4e"
     },
     {
-        "id": 94,
+        "id": 91,
         "name": "지학사 미술과정",
         "Language": ["css", "jquery"],
         "contentS": "디지털 교과서 타입으로 진행한 프로젝트입니다.",
@@ -250,7 +309,7 @@
         "objcolor": "#f05a94"
     },
     {
-        "id": 93,
+        "id": 90,
         "name": "코오롱 2024 윤리경영 과정",
         "Language": ["css", "jquery"],
         "contentS": "코오롱에서 24년 직원들에게 윤리경영 과정 교육을 위해 진행한 프로젝트입니다.",
@@ -288,7 +347,7 @@
         "objcolor": "coral"
     },
     {
-        "id": 92,
+        "id": 89,
         "name": "제안용 샘플 콘텐츠",
         "Language": ["css", "jquery"],
         "contentS": "회사측의 요청으로 만든 제안용 샘플중 일부입니다.",
@@ -322,7 +381,7 @@
         "objcolor": "#325175ff"
     },
     {
-        "id": 91,
+        "id": 88,
         "name": "영상 검수 프로그램",
         "Language": ["css", "jquery"],
         "contentS": "팀 업무를 위한 영상 검수 프로그램입니다.",
@@ -347,7 +406,7 @@
         "objcolor": "#4a88d4ff"
     },
     {
-        "id": 90,
+        "id": 87,
         "name": "대구한의대학교 VR 튜토리얼",
         "Language": ["css", "jquery"],
         "contentS": "대구한의대학교 VR교육을 위한 콘텐츠입니다.",
@@ -380,7 +439,7 @@
         "objcolor": "#269da9"
     },
     {
-        "id": 89,
+        "id": 86,
         "name": "서울신문 계절의 실종",
         "Language": ["css", "jquery"],
         "contentS": "온난화로 인한 이상기후에 대해 알려주는 콘텐츠입니다.",
@@ -425,7 +484,7 @@
         "objcolor": "#006b5f"
     },
     {
-        "id": 88,
+        "id": 85,
         "name": "한국교육학술정보원 KERIS 개발",
         "Language": ["css", "jquery"],
         "contentS": "개발도상국 국가들에 무료로 제공하는 초등, 중등 한국어 교육 과정입니다.",
@@ -463,7 +522,7 @@
         "objcolor": "#64a9fb"
     },
     {
-        "id": 87,
+        "id": 84,
         "name": "국립외교원",
         "Language": ["css", "jquery"],
         "contentS": "영상 기반 공무원 교육컨텐츠입니다.",
@@ -484,7 +543,7 @@
         "objcolor": "#6f4620"
     },
     {
-        "id": 86,
+        "id": 83,
         "name": "삼육보건대학교",
         "Language": ["css", "jquery"],
         "contentS": "영상 기반 삼육대학교 교육컨텐츠입니다.",
@@ -505,7 +564,7 @@
         "objcolor": "#a5cae7"
     },
     {
-        "id": 85,
+        "id": 82,
         "name": "경상대학교 전자책",
         "Language": ["css", "jquery"],
         "contentS": "Epub방식을 채택한 e북형식 교재입니다.",
