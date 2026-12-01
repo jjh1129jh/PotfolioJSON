@@ -193,33 +193,6 @@
     },
     {
         "id": 4,
-        "name": "OLD PORTFOLIO",
-        "Language": ["scss", "react"],
-        "contentS": "이전에 사용하던 React기반 포트폴리오입니다.",
-        "contentL": "이전에 사용하던 React기반 포트폴리오입니다. 간편한 ui로 되어있어 한눈에 포트폴리오를 확인 할수있습니다.",
-        "colorcode": "#dfb475",
-        "composition": ["메인페이지"],
-        "features": ["풀페이지", "스와이퍼"],
-        "MainImages": "https://raw.githubusercontent.com/jjh1129jh/PotfolioJSON/refs/heads/main/img/Old_Portfolio.png",
-        "image" : [],
-        "imageS" : [
-            {
-                "img" : "https://raw.githubusercontent.com/jjh1129jh/PotfolioJSON/refs/heads/main/img/Old_Portfolio_Pc.png",
-                "text" : "반응형 표준"
-            },
-            {
-                "img" : "https://raw.githubusercontent.com/jjh1129jh/PotfolioJSON/refs/heads/main/img/Old_Portfolio_Tb.png",
-                "text" : "반응형 태블릿"
-            },
-            {
-                "img" : "https://raw.githubusercontent.com/jjh1129jh/PotfolioJSON/refs/heads/main/img/Old_Portfolio_Mb.png",
-                "text" : "반응형 모바일"
-            }
-        ],
-        "weblink": "https://old-portfolio-beta.vercel.app/"
-    },
-    {
-        "id": 5,
         "name": "KFC",
         "Language": ["scss", "jquery"],
         "contentS": "KFC 홈페이지를 색다르게 리뉴얼 해봤습니다.",
@@ -246,7 +219,7 @@
         "weblink": "https://jhkfc.vercel.app/"
     },
     {
-        "id": 6,
+        "id": 5,
         "name": "이란 관광청",
         "Language": ["scss", "jquery"],
         "contentS": "자작 홈페이지입니다. 대만 이란 지역의 관광안내 페이지를 만들어보았습니다.",
@@ -286,7 +259,7 @@
         "weblink": "https://jhyilan.vercel.app/"
     },
     {
-        "id": 7,
+        "id": 6,
         "name": "NIKON",
         "Language": ["scss", "jquery"],
         "contentS": "니콘 홈페이지를 경쟁업체중 하나인 라이카의 스타일로 재구성 하였습니다.",
@@ -309,7 +282,7 @@
         "weblink": "https://jhnikon.vercel.app/"
     },
     {
-        "id": 8,
+        "id": 7,
         "name": "DONGBANG",
         "Language": ["scss", "jquery"],
         "contentS": "오래된 스타일의 동방 홈페이지를 리뉴얼 해봤습니다.",
