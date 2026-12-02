@@ -64,7 +64,7 @@
             },
             {
                 "img" : "https://raw.githubusercontent.com/jjh1129jh/PotfolioJSON/refs/heads/main/img/New_Portfolio_2.png",
-                "text" : "포트폴리오 이미지를 1초간 호버하면 클릭이 활성화되면서 그라데이션 테두리가 활성화 됩니다. (PC한정)"
+                "text" : "포트폴리오 이미지를 호버하면 클릭이 활성화되면서 그라데이션 테두리가 활성화 됩니다."
             }
         ],
         "imageS" : [
